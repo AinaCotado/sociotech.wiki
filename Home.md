@@ -1,1 +1,1 @@
-Welcome to the sociotec wiki!
+:wave:
