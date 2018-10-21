@@ -1,0 +1,1 @@
+**[desalgorimitzar o superalgorimitzar les nostres vides]**
