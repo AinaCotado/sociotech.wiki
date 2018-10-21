@@ -5,3 +5,7 @@ boira
 * location services off
 
 * eines x moure's: paraula + mapa ciutat/transport
+
+observacions:
+
+weather
