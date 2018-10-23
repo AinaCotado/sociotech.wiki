@@ -1,6 +1,8 @@
 **[desalgorimitzar o superalgorimitzar les nostres vides]**
 
-codi conducta pis d'estudiants
+desalgorimitzar
+
+comportament oposat al codi de conducta del pis d'estudiants
 
 * pagar a temps
 * netetja i ordre quan toca
