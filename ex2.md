@@ -6,9 +6,13 @@ boira
 
 * eines x moure's: paraula + mapa ciutat/transport
 
+
 observacions:
 
 afecta directament al ritme
+
 0 optimització del temps-espai
+
 tard a tot arreu -.-
+
 prendre consciència de l'organització de l'espai i les magnituds de la ciutat
