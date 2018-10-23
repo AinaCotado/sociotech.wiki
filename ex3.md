@@ -2,7 +2,7 @@
 
 desalgorimitzar
 
-comportament oposat al codi de conducta del pis d'estudiants
+codi de conducta pis d'estudiants
 
 * [no] pagar a temps
 * [no] netetja i ordre quan toca
