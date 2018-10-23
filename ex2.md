@@ -7,7 +7,7 @@ boira
 * eines x moure's: paraula + mapa ciutat/transport
 
 
-observacions:
+**observacions**:
 
 afecta directament al ritme
 
