@@ -12,3 +12,5 @@ codi de conducta pis d'estudiants
 * [no] avisar quan venen amics/festa
 * [si] animals
 * [si] fum
+
+24.11.2018 no em parla
