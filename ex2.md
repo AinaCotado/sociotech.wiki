@@ -16,3 +16,6 @@ afecta directament al ritme
 tard a tot arreu -.-
 
 prendre consciència de l'organització de l'espai i les magnituds de la ciutat
+
+
+![](https://raw.githubusercontent.com/AinaCotado/sociotech/master/IMG_1617.jpg)
