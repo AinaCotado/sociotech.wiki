@@ -1,10 +1,10 @@
-**[google]**
+**[debat google]**
 
 
 👍
-puntos de acceso a todos los medios
+punts d'accés a tots els medis
 
 
 
 👎
-la edición de periódicos o la industria de la música han caído el 70% desde 2001
+l'edició de diaris o la indústria de la música han caigut el 70% des de 2001
