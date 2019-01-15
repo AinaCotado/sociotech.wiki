@@ -9,13 +9,13 @@ var r1=null
 var r2=null
 var r3=null
 var r4=null
-~~~~
+
 function setup(){
-~~~~
+
   title = createDiv('¿Cómo es tu amiga IDEAL?');
   title.style('font-size', '16px');
   title.style('color', '#ff0000');
-~~~~
+
 
   t1 = createDiv('El cuento de hadas de tu compi y tú es de ¡¡aventuras a tope!!');
   b1 = createButton("no");
