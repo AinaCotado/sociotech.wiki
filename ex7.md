@@ -4,7 +4,7 @@
 var t1, t2, t3, t4; //preguntas
 var b1, b2, b3, b4, b5, b6, b7, b8;
 var r1, r2, r3, r4; //respuestas
-~~~~
+
 var r1=null
 var r2=null
 var r3=null
